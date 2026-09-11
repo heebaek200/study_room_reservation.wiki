@@ -31,7 +31,7 @@ Jira처럼 복잡한 관리 체계를 처음부터 만들기보다는, 현재 �
 
 ## 사용 예시
 
-개인 프로젝트인 YMS SaaS에서 GitHub Projects를 먼저 사용하며 작업 관리 방식을 시험하고 있습니다.
+이전 팀 프로젝트에서 먼저 사용하며 작업 관리 방식을 시험해 보았습니다.
 
 - GitHub Projects: [프로젝트 링크](https://github.com/users/heebaek200/projects/4)
 
