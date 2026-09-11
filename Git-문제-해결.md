@@ -48,6 +48,13 @@ git restore --source=main -- src/server/UserHandler.java
 
 > 이 명령을 실행하면 아직 Commit하지 않은 수정 내용이 사라집니다. 필요한 내용이 없는지 반드시 먼저 확인합니다.
 
+만약 파일 충돌로 인해 복구가 안된다면 다음과 같이 강제로 되돌리는 방법이 있습니다.
+
+```bash
+git fetch origin
+git reset --hard origin/main
+```
+
 ## 로컬 저장소에서 파일 충돌이 일어났다면?
 
 먼저 충돌한 파일을 확인합니다.
