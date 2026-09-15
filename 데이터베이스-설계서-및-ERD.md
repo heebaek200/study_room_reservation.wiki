@@ -357,6 +357,9 @@ GRANT ALL PRIVILEGES ON `study_room_reservation`.* TO 'testuser1'@'localhost';
 ```
 
 ## 10. 테스트용 DML
+<details>
+<summary>테스트용 DML 펼치기・접기</summary>
+
 ```sql
 -- 스터디룸 예약 관리 시스템 테스트 데이터
 -- 빈 테이블에서 최초 1회 실행합니다.
@@ -1012,6 +1015,7 @@ WHERE r1.status = 'CONFIRMED'
   AND r2.status = 'CONFIRMED';
 
 ```
+</details>
 
 ---
 
