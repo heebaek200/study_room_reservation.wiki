@@ -148,10 +148,13 @@
 
 ```mermaid
 flowchart LR
-    users["users"]
-    study_room["study_room"]
-    reservation["reservation"]
-    refund["refund"]
+    users["users<br/>회원<br/><br/>user_id : 회원 ID<br/>email : 이메일<br/>password_hash : 비밀번호 해시<br/>name : 이름<br/>role : 권한<br/>status : 회원 상태"]
+
+    study_room["study_room<br/>스터디룸<br/><br/>room_id : 스터디룸 ID<br/>name : 스터디룸명<br/>capacity : 수용 인원<br/>hourly_rate : 시간당 이용료"]
+
+    reservation["reservation<br/>예약<br/><br/>reservation_id : 예약 ID<br/>user_id : 회원 ID<br/>room_id : 스터디룸 ID<br/>start_time : 예약 시작 일시<br/>end_time : 예약 종료 일시<br/>total_price : 총 이용 금액<br/>status : 예약 상태"]
+
+    refund["refund<br/>환불<br/><br/>refund_id : 환불 ID<br/>reservation_id : 예약 ID<br/>status : 환불 상태"]
 
     users -->|"1 : N"| reservation
     study_room -->|"1 : N"| reservation
