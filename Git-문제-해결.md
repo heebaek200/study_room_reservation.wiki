@@ -157,3 +157,23 @@ git push -u origin f/12
 
 이후 작업 브랜치에서 테스트하고 Pull Request를 작성합니다.
 
+
+## 현재 작업 중이던 브랜치에 main의 수정 내용을 병합하는 절차
+```bash
+# 1. 현재 변경 상태 확인
+git status --short
+
+# 2. 현재 작업이 남아 있다면 먼저 커밋
+git add <파일명>
+git commit -m "작업 내용"
+
+# 3. main 최신 정보 가져오기
+git fetch origin
+
+# 4. 원격 main을 현재 브랜치에 병합
+git merge origin/main
+
+# (충돌발생시!) 만약 충돌이 발생했다면 파일 수정 후 커밋
+git add <충돌을 해결한 파일>
+git commit
+```
